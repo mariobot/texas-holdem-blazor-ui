@@ -1,0 +1,161 @@
+@page "/"
+@rendermode InteractiveServer
+@using Microsoft.AspNetCore.Components
+
+<PageTitle>River Room — Texas Hold’em</PageTitle>
+
+<main class="app-shell">
+    <header class="topbar">
+        <a class="brand" href="/" aria-label="River Room home">
+            <span class="brand-mark">R<span>♠</span></span>
+            <span class="brand-name">RIVER<span>ROOM</span></span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a class="nav-link active" href="/">Play</a>
+            <a class="nav-link" href="#table">Tables</a>
+            <a class="nav-link" href="#leaderboard">Leaderboard</a>
+        </nav>
+
+        <div class="topbar-right">
+            <div class="balance">
+                <span class="balance-label">YOUR BALANCE</span>
+                <span class="balance-value"><span class="coin">◆</span> 2,450.00</span>
+            </div>
+            <button class="profile-button" aria-label="Profile for Alex Morgan">AM</button>
+        </div>
+    </header>
+
+    <section class="game-heading" aria-labelledby="game-title">
+        <div>
+            <div class="eyebrow"><span class="live-dot"></span> PRIVATE TABLE <span class="eyebrow-divider">/</span> TABLE #08</div>
+            <h1 id="game-title">The High Stakes Room</h1>
+            <p class="game-subtitle">Texas Hold’em <span>·</span> No Limit <span>·</span> 6-Max</p>
+        </div>
+        <div class="table-info">
+            <div class="blind-info"><span>BLINDS</span><strong>$5 <i>/</i> $10</strong></div>
+            <div class="info-divider"></div>
+            <div class="blind-info"><span>BUY-IN</span><strong>$500</strong></div>
+            <button class="icon-button" aria-label="Table options">•••</button>
+        </div>
+    </section>
+
+    <section class="table-stage" id="table" aria-label="Texas Hold’em poker table">
+        <div class="table-glow"></div>
+        <div class="poker-table">
+            <div class="felt">
+                <div class="felt-logo"><span>R♠</span> RIVER ROOM</div>
+                <div class="table-badge">HAND <strong>#8,421</strong></div>
+
+                <div class="seat seat-top-left">
+                    <div class="player-avatar avatar-lilac">JM</div>
+                    <span class="dealer-button">D</span>
+                    <div class="player-name">julesm</div>
+                    <div class="player-stack">$1,240</div>
+                    <div class="opponent-cards" aria-label="Two face-down cards"><span></span><span></span></div>
+                </div>
+
+                <div class="seat seat-top">
+                    <div class="player-avatar avatar-blue">TK</div>
+                    <div class="player-name">turnking</div>
+                    <div class="player-stack">$860</div>
+                    <div class="opponent-cards" aria-label="Two face-down cards"><span></span><span></span></div>
+                </div>
+
+                <div class="seat seat-top-right">
+                    <div class="player-avatar avatar-rose">SR</div>
+                    <div class="player-name">sarah_r</div>
+                    <div class="player-stack">$2,105</div>
+                    <div class="opponent-cards" aria-label="Two face-down cards"><span></span><span></span></div>
+                </div>
+
+                <div class="seat seat-left">
+                    <div class="player-avatar avatar-gold">DV</div>
+                    <div class="player-name">d-vaughn</div>
+                    <div class="player-stack">$975</div>
+                    <div class="opponent-cards" aria-label="Two face-down cards"><span></span><span></span></div>
+                    <div class="player-action">FOLDS</div>
+                </div>
+
+                <div class="seat seat-right">
+                    <div class="player-avatar avatar-mint">CL</div>
+                    <span class="dealer-button">D</span>
+                    <div class="player-name">c_lopez</div>
+                    <div class="player-stack">$1,530</div>
+                    <div class="opponent-cards" aria-label="Two face-down cards"><span></span><span></span></div>
+                    <div class="player-action">CALLS $10</div>
+                </div>
+
+                <div class="hand-center">
+                    <div class="pot-label"><span>✦</span> TOTAL POT</div>
+                    <div class="pot-amount">$145.00</div>
+                    <div class="community-cards" aria-label="Community cards: ace of spades, king of hearts, queen of spades, ten of diamonds, and seven of clubs">
+                        <div class="playing-card"><span class="card-corner">A<br>♠</span><span class="card-center black-suit">♠</span><span class="card-corner bottom-corner">A<br>♠</span></div>
+                        <div class="playing-card"><span class="card-corner">K<br>♥</span><span class="card-center red-suit">♥</span><span class="card-corner bottom-corner">K<br>♥</span></div>
+                        <div class="playing-card"><span class="card-corner">Q<br>♠</span><span class="card-center black-suit">♠</span><span class="card-corner bottom-corner">Q<br>♠</span></div>
+                        <div class="playing-card"><span class="card-corner">10<br>♦</span><span class="card-center red-suit">♦</span><span class="card-corner bottom-corner">10<br>♦</span></div>
+                        <div class="playing-card muted-card"><span class="card-corner">7<br>♣</span><span class="card-center black-suit">♣</span><span class="card-corner bottom-corner">7<br>♣</span></div>
+                    </div>
+                    <div class="street-label"><span></span> RIVER <span></span></div>
+                </div>
+
+                <div class="seat seat-you">
+                    <div class="your-cards" aria-label="Your cards: ace of hearts and queen of hearts">
+                        <div class="playing-card your-card"><span class="card-corner">A<br>♥</span><span class="card-center red-suit">♥</span><span class="card-corner bottom-corner">A<br>♥</span></div>
+                        <div class="playing-card your-card second-card"><span class="card-corner">Q<br>♥</span><span class="card-center red-suit">♥</span><span class="card-corner bottom-corner">Q<br>♥</span></div>
+                    </div>
+                    <div class="player-avatar avatar-you">AM</div>
+                    <div class="your-player-details">
+                        <div class="player-name">Alex Morgan <span class="you-tag">YOU</span></div>
+                        <div class="player-stack">$1,820 <span class="stack-change">+$25</span></div>
+                    </div>
+                    <span class="dealer-button you-dealer">D</span>
+                    <div class="turn-indicator"><span class="turn-dot"></span> YOUR TURN</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="action-area" aria-label="Your action">
+        <div class="action-context">
+            <div class="turn-clock"><span class="clock-ring">17</span></div>
+            <div>
+                <div class="context-title">You’re up</div>
+                <div class="context-subtitle">Current bet <strong>$25</strong> <span>·</span> Call <strong>$15</strong></div>
+            </div>
+        </div>
+
+        <div class="raise-control">
+            <div class="raise-label-row"><label for="raise-amount">RAISE TO</label><span class="raise-value">$@raiseAmount</span></div>
+            <input id="raise-amount" type="range" min="30" max="300" step="5" @bind="raiseAmount" @bind:event="oninput" aria-label="Raise amount" />
+            <div class="range-limits"><span>$30</span><span>$300</span></div>
+        </div>
+
+        <div class="action-buttons">
+            <button class="action-button fold-button" @onclick="PreviewFold">Fold</button>
+            <button class="action-button call-button" @onclick="PreviewCall">Call <span>$15</span></button>
+            <button class="action-button raise-button" @onclick="PreviewRaise">Raise to $@raiseAmount <span>↗</span></button>
+        </div>
+    </section>
+
+    <footer class="status-bar">
+        <div class="status-message"><span class="status-mark">i</span> @actionMessage</div>
+        <div class="status-right"><span class="connection-dot"></span> Connected <span class="status-separator">·</span> <a href="#help">How to play</a></div>
+    </footer>
+</main>
+
+@code {
+    private int raiseAmount = 75;
+    private string actionMessage = "This is a visual demo — actions are for preview only.";
+
+    private void PreviewAction(string action)
+    {
+        actionMessage = $"{action} selected — visual demo only, no chips were moved.";
+    }
+
+    private void PreviewFold() => PreviewAction("Fold");
+
+    private void PreviewCall() => PreviewAction("Call $15");
+
+    private void PreviewRaise() => PreviewAction($"Raise to ${raiseAmount}");
+}
